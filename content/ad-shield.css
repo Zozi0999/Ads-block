@@ -1,0 +1,1036 @@
+/* Elements explicitly flagged & hidden by ZOZ AdShield E5 */
+html:not([data-zoz-disabled="1"]) [data-zoz-ad-hidden="1"],
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) [data-zoz-video-hidden="1"] {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  opacity: 0 !important;
+  height: 0 !important;
+  min-height: 0 !important;
+  max-height: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Visual indicator for links armed on 1st click, awaiting 2nd confirmation click */
+[data-zoz-confirm-click="1"] {
+  outline: 2px dashed #f59e0b !important;
+  outline-offset: 2px !important;
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.22) !important;
+}
+
+/* Instant cosmetic ad-blocking rules (disabled automatically on whitelisted/off sites) */
+html:not([data-zoz-disabled="1"]) ins.adsbygoogle,
+html:not([data-zoz-disabled="1"]) [data-ad-slot],
+html:not([data-zoz-disabled="1"]) [data-ad-client],
+html:not([data-zoz-disabled="1"]) [data-google-query-id],
+html:not([data-zoz-disabled="1"]) [id^="google_ads_iframe"],
+html:not([data-zoz-disabled="1"]) [id^="div-gpt-ad"],
+html:not([data-zoz-disabled="1"]) [class*="adsbygoogle"],
+html:not([data-zoz-disabled="1"]) [id*="taboola" i],
+html:not([data-zoz-disabled="1"]) [class*="taboola" i],
+html:not([data-zoz-disabled="1"]) [class*="outbrain" i],
+html:not([data-zoz-disabled="1"]) [id*="mgid" i],
+html:not([data-zoz-disabled="1"]) [class*="mgid" i],
+html:not([data-zoz-disabled="1"]) [class*="revcontent" i],
+html:not([data-zoz-disabled="1"]) [id*="iklan" i],
+html:not([data-zoz-disabled="1"]) [class*="iklan" i],
+html:not([data-zoz-disabled="1"]) [class*="ad-banner" i],
+html:not([data-zoz-disabled="1"]) [class*="ad_banner" i],
+html:not([data-zoz-disabled="1"]) [class*="ads-banner" i],
+html:not([data-zoz-disabled="1"]) [class*="ad-slot" i],
+html:not([data-zoz-disabled="1"]) [class*="ad-container" i],
+html:not([data-zoz-disabled="1"]) [class*="ad-wrapper" i],
+html:not([data-zoz-disabled="1"]) [class*="ads-container" i],
+html:not([data-zoz-disabled="1"]) [class*="floating-ad" i],
+html:not([data-zoz-disabled="1"]) [class*="sticky-ad" i],
+html:not([data-zoz-disabled="1"]) [class*="popup-ad" i],
+html:not([data-zoz-disabled="1"]) [class*="banner-ads" i],
+html:not([data-zoz-disabled="1"]) [aria-label*="advertisement" i],
+html:not([data-zoz-disabled="1"]) [aria-label*="sponsored" i],
+html:not([data-zoz-disabled="1"]) [aria-label*="iklan" i],
+html:not([data-zoz-disabled="1"]) iframe[src*="doubleclick.net"],
+html:not([data-zoz-disabled="1"]) iframe[src*="googlesyndication.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="googleadservices.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="adnxs.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="criteo.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="popads.net"],
+html:not([data-zoz-disabled="1"]) iframe[src*="popcash.net"],
+html:not([data-zoz-disabled="1"]) iframe[src*="adsterra.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="exoclick.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="mgid.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="taboola.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="outbrain.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="propellerads.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="monetag.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="hilltopads.net"],
+html:not([data-zoz-disabled="1"]) iframe[src*="clickadu.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="onclickalgo.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="trafficfactory.biz"],
+html:not([data-zoz-disabled="1"]) iframe[src*="trafficfactory.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="opoxv.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="dstmsz.click"],
+html:not([data-zoz-disabled="1"]) iframe[src*="zline0.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="realsrv.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="magsrv.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="pemsrv.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="tsyndicate.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="trafficstars.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="adtng.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="jads.co"],
+html:not([data-zoz-disabled="1"]) iframe[src*="xlirdr.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="rmhfrtnd.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="twinrdsrv.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="bngpt.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="bngprm.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="stripchat.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="chaturbate.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="bongacams.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="livejasmin.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="camsoda.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="jerkmate.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="awempire.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="mnaspm.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="trackwilltrk.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="adspyglass.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="clickadilla.com"],
+html:not([data-zoz-disabled="1"]) iframe[src*="trafficjunky.net"],
+html:not([data-zoz-disabled="1"]) iframe[width="300"][height="250"],
+html:not([data-zoz-disabled="1"]) iframe[width="315"][height="300"],
+html:not([data-zoz-disabled="1"]) iframe[width="300"][height="100"],
+html:not([data-zoz-disabled="1"]) iframe[width="728"][height="90"],
+html:not([data-zoz-disabled="1"]) iframe[width="160"][height="600"],
+html:not([data-zoz-disabled="1"]) iframe[width="300"][height="600"],
+html:not([data-zoz-disabled="1"]) iframe[width="468"][height="60"],
+html:not([data-zoz-disabled="1"]) iframe[width="320"][height="50"],
+html:not([data-zoz-disabled="1"]) iframe[width="970"][height="90"],
+html:not([data-zoz-disabled="1"]) iframe[width="970"][height="250"],
+html:not([data-zoz-disabled="1"]) #ad-footer,
+html:not([data-zoz-disabled="1"]) #ad-footer2,
+html:not([data-zoz-disabled="1"]) #ad-footer-mobile,
+html:not([data-zoz-disabled="1"]) .ad-footer,
+html:not([data-zoz-disabled="1"]) #video-ad,
+html:not([data-zoz-disabled="1"]) .video-ad,
+html:not([data-zoz-disabled="1"]) #video-ad-block,
+html:not([data-zoz-disabled="1"]) .video-ad-block,
+html:not([data-zoz-disabled="1"]) #square-ad,
+html:not([data-zoz-disabled="1"]) .square-ad,
+html:not([data-zoz-disabled="1"]) .thumb-ad,
+html:not([data-zoz-disabled="1"]) .thumb-block.thumb-ad,
+html:not([data-zoz-disabled="1"]) .thumb-nat-ad,
+html:not([data-zoz-disabled="1"]) .thumb-nat-exo-ad,
+html:not([data-zoz-disabled="1"]) .exo-ad-ins-container,
+html:not([data-zoz-disabled="1"]) .exo-ad-ins,
+html:not([data-zoz-disabled="1"]) .exo-ad-ins-div,
+html:not([data-zoz-disabled="1"]) .exo-ad-footer,
+html:not([data-zoz-disabled="1"]) .ad-support-desktop,
+html:not([data-zoz-disabled="1"]) .ad-support-mobile,
+html:not([data-zoz-disabled="1"]) div[class^="ntv"]:has(> div[class^="hd"]):has(> div[class^="msf"]),
+html:not([data-zoz-disabled="1"]) #content > div[class^="ntv"]:has(> style):has(> a.btn),
+html:not([data-zoz-disabled="1"]) #content > div:has(> a[href*="zline0.com"]),
+html:not([data-zoz-disabled="1"]) #content > div:has(> a[href*="/v1/d.php?z="]),
+html:not([data-zoz-disabled="1"]) .ad-support,
+html:not([data-zoz-disabled="1"]) .xv-ad,
+html:not([data-zoz-disabled="1"]) .ad-block,
+html:not([data-zoz-disabled="1"]) .remove-ads,
+html:not([data-zoz-disabled="1"]) .exo-native-widget,
+html:not([data-zoz-disabled="1"]) .tf-ad,
+html:not([data-zoz-disabled="1"]) .cam-widget,
+html:not([data-zoz-disabled="1"]) .live-cams-widget,
+html:not([data-zoz-disabled="1"]) [id^="ad_"],
+html:not([data-zoz-disabled="1"]) [id^="ad-"],
+html:not([data-zoz-disabled="1"]) [data-ad],
+html:not([data-zoz-disabled="1"]) [data-ads],
+html:not([data-zoz-disabled="1"]) [data-zoneid],
+html:not([data-zoz-disabled="1"]) a[href*="slotgacor" i],
+html:not([data-zoz-disabled="1"]) a[href*="judionline" i],
+html:not([data-zoz-disabled="1"]) a[href*="maxwin" i],
+html:not([data-zoz-disabled="1"]) a[href*="togel" i],
+html:not([data-zoz-disabled="1"]) a[href*="popads.net"],
+html:not([data-zoz-disabled="1"]) a[href*="adsterra.com"],
+html:not([data-zoz-disabled="1"]) a[href*="exoclick.com"],
+html:not([data-zoz-disabled="1"]) a[href*="onclickalgo.com"],
+html:not([data-zoz-disabled="1"]) a[href*="trafficfactory.biz"],
+html:not([data-zoz-disabled="1"]) a[href*="trafficfactory.com"],
+html:not([data-zoz-disabled="1"]) a[href*="opoxv.com"],
+html:not([data-zoz-disabled="1"]) a[href*="dstmsz.click"],
+html:not([data-zoz-disabled="1"]) a[href*="zline0.com"],
+html:not([data-zoz-disabled="1"]) a[href*="/v1/d.php?z="],
+html:not([data-zoz-disabled="1"]) a[href*="mmcdn.com"],
+html:not([data-zoz-disabled="1"]) li:has(> a[href*="zline0.com"]),
+html:not([data-zoz-disabled="1"]) li:has(> a[href*="/v1/d.php?z="]),
+html:not([data-zoz-disabled="1"]) li:has(> a.live-cams),
+html:not([data-zoz-disabled="1"]) li:has(> a.nutaku-games),
+html:not([data-zoz-disabled="1"]) a[href*="marzaent.com"],
+html:not([data-zoz-disabled="1"]) img[src*="mmcdn.com"],
+html:not([data-zoz-disabled="1"]) img[src*="bkcdn.net"],
+html:not([data-zoz-disabled="1"]) video[src*="mmcdn.com"],
+html:not([data-zoz-disabled="1"]) video[src*="bkcdn.net"],
+html:not([data-zoz-disabled="1"]) a[href*="realsrv.com"],
+html:not([data-zoz-disabled="1"]) a[href*="tsyndicate.com"],
+html:not([data-zoz-disabled="1"]) a[href*="xlirdr.com"],
+html:not([data-zoz-disabled="1"]) a[href*="bngpt.com"],
+html:not([data-zoz-disabled="1"]) a[href*="afu.php"],
+html:not([data-zoz-disabled="1"]) img[alt*="slot gacor" i],
+html:not([data-zoz-disabled="1"]) img[alt*="judi online" i] {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  height: 0 !important;
+  min-height: 0 !important;
+  max-height: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Video-player & in-stream ad overlays (disabled when video shield off or whitelisted) */
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ytd-ad-slot-renderer,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ytd-promoted-sparkles-web-renderer,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ytd-display-ad-renderer,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ytd-in-feed-ad-layout-renderer,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ytd-banner-promo-renderer,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ytd-action-companion-ad-renderer,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ytd-promoted-video-renderer,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ytd-masthead-ad-v3-renderer,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) #player-ads,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) #masthead-ad,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) .ytp-ad-overlay-container,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) .ytp-ad-text-overlay,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) .ytp-ad-image-overlay,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) .ytp-ad-player-overlay-instream-info,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) .ima-ad-container,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) .vjs-ad-overlay,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) .jw-plugin-vast,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) .fluid_nonLinear_ad,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) .fluid_ad_cta,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) .video-ad-overlay,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) .player-ad-overlay,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) .in-video-ad,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) .preroll-overlay,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) .vast-blocker,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) [class*="video-ad-banner" i],
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) [id*="video-ad-overlay" i],
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ytd-rich-item-renderer:has(ytd-ad-slot-renderer),
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ytd-rich-item-renderer:has(ad-badge-view-model),
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ytd-rich-section-renderer:has(ytd-statement-banner-renderer),
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ytd-rich-section-renderer:has(ytd-brand-video-shelf-renderer),
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ytd-search-pyv-renderer,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ytd-promoted-sparkles-text-search-renderer,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ytd-compact-promoted-video-renderer,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ytd-compact-promoted-item-renderer,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ad-slot-renderer,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ad-badge-view-model,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) yt-lockup-view-model:has(ad-badge-view-model),
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ytd-compact-video-renderer:has(ad-badge-view-model),
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) yt-mealbar-promo-renderer,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) .ytp-ad-overlay-slot,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ytd-rich-item-renderer:has(ad-slot-renderer),
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ytd-reel-video-renderer:has(ytd-ad-slot-renderer),
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ytd-companion-slot-renderer,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ytd-player-legacy-desktop-watch-ads-renderer,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-ads"],
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ytd-statement-banner-renderer,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ytd-brand-video-singleton-renderer,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) ytd-brand-video-shelf-renderer,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) .ytp-ad-player-overlay-layout,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) .ytp-ad-action-interstitial,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) .ytp-ad-visit-advertiser-button,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) .ytp-ad-feedback-dialog-renderer,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) .ytp-ad-survey,
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) div[data-a-target="video-ad-label"],
+html:not([data-zoz-disabled="1"]):not([data-zoz-video-disabled="1"]) div[data-a-target="video-ad-countdown"] {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  height: 0 !important;
+  min-height: 0 !important;
+  max-height: 0 !important;
+  overflow: hidden !important;
+}
+
+/* ZOZ E5 Semantic Video Recommendation Engine */
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) [data-zoz-rec-flex="col"] {
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) [data-zoz-rec-flex="wrap"] {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: flex-start !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-banner {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 8px !important;
+  margin: 0 0 8px 0 !important;
+  padding: 6px 10px !important;
+  border-radius: 8px !important;
+  background: rgba(8, 13, 26, 0.92) !important;
+  border: 1px solid rgba(16, 185, 129, 0.55) !important;
+  color: #34d399 !important;
+  font-family: system-ui, -apple-system, sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  line-height: 1.3 !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-off-btn {
+  background: #1e293b !important;
+  color: #e2e8f0 !important;
+  border: 1px solid #334155 !important;
+  border-radius: 5px !important;
+  padding: 2px 8px !important;
+  font-size: 10.5px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  flex-shrink: 0 !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-off-btn:hover {
+  border-color: #22d3ee !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) [data-zoz-rec-promoted="1"] {
+  display: block !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) [data-zoz-rec-overflow="1"],
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) [data-zoz-rec-filtered="1"] {
+  display: none !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) [data-zoz-rec-low="1"] {
+  opacity: 0.62 !important;
+  transition: opacity 0.15s ease !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) [data-zoz-rec-low="1"]:hover {
+  opacity: 1 !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-actions {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  flex-shrink: 0 !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-focus-btn {
+  background: #1e293b !important;
+  color: #cbd5e1 !important;
+  border: 1px solid #334155 !important;
+  border-radius: 5px !important;
+  padding: 2px 8px !important;
+  font-size: 10.5px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  flex-shrink: 0 !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-focus-btn.active {
+  background: rgba(16, 185, 129, 0.2) !important;
+  border-color: #10b981 !important;
+  color: #34d399 !important;
+}
+
+html[data-zoz-disabled="1"] .zoz-rec-banner,
+html[data-zoz-disabled="1"] .zoz-rec-yt-inline,
+html[data-zoz-disabled="1"] .zoz-rec-xv-inline,
+html[data-zoz-disabled="1"] .zoz-rec-xv-discovery-grid,
+html[data-zoz-rec-disabled="1"] .zoz-rec-banner,
+html[data-zoz-rec-disabled="1"] .zoz-rec-yt-inline,
+html[data-zoz-rec-disabled="1"] .zoz-rec-xv-inline,
+html[data-zoz-rec-disabled="1"] .zoz-rec-xv-discovery-grid {
+  display: none !important;
+}
+
+/* Seamless Native YouTube Light & Dark Integration */
+html[data-zoz-site="youtube"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-banner {
+  background: var(--yt-spec-badge-chip-background, rgba(0, 0, 0, 0.05)) !important;
+  border: 1px solid var(--yt-spec-10-percent-layer, rgba(0, 0, 0, 0.08)) !important;
+  color: var(--yt-spec-text-primary, #0f0f0f) !important;
+  border-radius: 8px !important;
+  padding: 6px 10px !important;
+  font-family: "Roboto", "Arial", sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+}
+
+html[data-zoz-site="youtube"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-focus-btn,
+html[data-zoz-site="youtube"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-off-btn {
+  background: var(--yt-spec-badge-chip-background, rgba(0, 0, 0, 0.06)) !important;
+  color: var(--yt-spec-text-primary, #0f0f0f) !important;
+  border: none !important;
+  border-radius: 8px !important;
+  padding: 4px 10px !important;
+  font-size: 11.5px !important;
+  font-weight: 500 !important;
+}
+
+html[data-zoz-site="youtube"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-focus-btn:hover,
+html[data-zoz-site="youtube"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-off-btn:hover {
+  background: var(--yt-spec-button-chip-background-hover, rgba(0, 0, 0, 0.12)) !important;
+}
+
+html[data-zoz-site="youtube"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-focus-btn.active {
+  background: var(--yt-spec-text-primary, #0f0f0f) !important;
+  color: var(--yt-spec-text-primary-inverse, #ffffff) !important;
+}
+
+html[data-zoz-site="youtube"][dark]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-banner,
+html[data-zoz-site="youtube"][data-zoz-dark="1"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-banner {
+  background: var(--yt-spec-badge-chip-background, rgba(255, 255, 255, 0.08)) !important;
+  border: 1px solid var(--yt-spec-10-percent-layer, rgba(255, 255, 255, 0.12)) !important;
+  color: var(--yt-spec-text-primary, #f1f1f1) !important;
+  border-radius: 8px !important;
+  padding: 6px 10px !important;
+  font-family: "Roboto", "Arial", sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+}
+
+html[data-zoz-site="youtube"][dark]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-focus-btn,
+html[data-zoz-site="youtube"][dark]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-off-btn,
+html[data-zoz-site="youtube"][data-zoz-dark="1"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-focus-btn,
+html[data-zoz-site="youtube"][data-zoz-dark="1"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-off-btn {
+  background: var(--yt-spec-badge-chip-background, rgba(255, 255, 255, 0.1)) !important;
+  color: var(--yt-spec-text-primary, #f1f1f1) !important;
+  border: none !important;
+  border-radius: 8px !important;
+  padding: 4px 10px !important;
+  font-size: 11.5px !important;
+  font-weight: 500 !important;
+}
+
+html[data-zoz-site="youtube"][dark]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-focus-btn:hover,
+html[data-zoz-site="youtube"][dark]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-off-btn:hover,
+html[data-zoz-site="youtube"][data-zoz-dark="1"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-focus-btn:hover,
+html[data-zoz-site="youtube"][data-zoz-dark="1"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-off-btn:hover {
+  background: var(--yt-spec-button-chip-background-hover, rgba(255, 255, 255, 0.2)) !important;
+}
+
+html[data-zoz-site="youtube"][dark]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-focus-btn.active,
+html[data-zoz-site="youtube"][data-zoz-dark="1"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-focus-btn.active {
+  background: var(--yt-spec-text-primary, #f1f1f1) !important;
+  color: var(--yt-spec-text-primary-inverse, #0f0f0f) !important;
+}
+
+/* Watch Sidebar Column & Banner Calibration on YouTube */
+html[data-zoz-site="youtube"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) #secondary .zoz-rec-banner,
+html[data-zoz-site="youtube"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) #related .zoz-rec-banner {
+  flex-direction: column !important;
+  align-items: stretch !important;
+  gap: 8px !important;
+  padding: 8px 10px !important;
+  margin: 0 0 12px 0 !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+html[data-zoz-site="youtube"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) #secondary .zoz-rec-banner .zoz-rec-actions,
+html[data-zoz-site="youtube"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) #related .zoz-rec-banner .zoz-rec-actions {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 6px !important;
+}
+
+html[data-zoz-site="youtube"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) ytd-browse .zoz-rec-banner {
+  width: calc(100% - 32px) !important;
+  max-width: 100% !important;
+  margin: 4px 16px 14px 16px !important;
+  box-sizing: border-box !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-yt-inline {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 10px !important;
+  margin: 0 0 14px 0 !important;
+  padding: 2px 0 !important;
+  background: transparent !important;
+  border: none !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+  width: 100% !important;
+  min-height: 94px !important;
+  position: relative !important;
+  z-index: 1 !important;
+  box-sizing: border-box !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) [data-zoz-rec-container="1"] > yt-lockup-view-model,
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) [data-zoz-rec-container="1"] > ytd-compact-video-renderer,
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) [data-zoz-rec-container="1"] > ytd-compact-playlist-renderer {
+  margin: 0 0 12px 0 !important;
+  padding-top: 4px !important;
+  box-sizing: border-box !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-yt-inline-thumb {
+  position: relative !important;
+  width: 168px !important;
+  height: 94px !important;
+  border-radius: 8px !important;
+  overflow: hidden !important;
+  flex: 0 0 168px !important;
+  background: #e5e5e5 !important;
+}
+
+html[dark]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-yt-inline-thumb {
+  background: #272727 !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-yt-inline-img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  display: block !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-yt-inline-dur {
+  position: absolute !important;
+  bottom: 4px !important;
+  right: 4px !important;
+  padding: 1px 4px !important;
+  border-radius: 4px !important;
+  background: rgba(0, 0, 0, 0.8) !important;
+  color: #ffffff !important;
+  font-family: "Roboto", "Arial", sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  line-height: 14px !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-yt-inline-info {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 4px !important;
+  min-width: 0 !important;
+  flex: 1 !important;
+  padding-right: 4px !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-yt-inline-title {
+  font-family: "Roboto", "Arial", sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  line-height: 20px !important;
+  color: var(--yt-spec-text-primary, #0f0f0f) !important;
+  display: -webkit-box !important;
+  -webkit-line-clamp: 2 !important;
+  -webkit-box-orient: vertical !important;
+  overflow: hidden !important;
+}
+
+html[dark]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-yt-inline-title,
+html[data-zoz-dark="1"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-yt-inline-title {
+  color: var(--yt-spec-text-primary, #f1f1f1) !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-yt-inline-meta {
+  font-family: "Roboto", "Arial", sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 400 !important;
+  line-height: 18px !important;
+  color: var(--yt-spec-text-secondary, #606060) !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+html[dark]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-yt-inline-meta,
+html[data-zoz-dark="1"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-yt-inline-meta {
+  color: var(--yt-spec-text-secondary, #aaaaaa) !important;
+}
+
+/* YouTube Homepage Feed Multi-Column Desktop Grid Cards (XVideos-like rows) */
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) [data-zoz-rec-layout="flex"] {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  align-content: flex-start !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) ytd-rich-grid-renderer[data-zoz-grid-cols],
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) ytd-rich-grid-renderer:has([data-zoz-rec-container="1"]) {
+  --ytd-rich-grid-items-per-row: 4 !important;
+}
+
+@media (max-width: 1180px) {
+  html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) ytd-rich-grid-renderer:has([data-zoz-rec-container="1"]) {
+    --ytd-rich-grid-items-per-row: 3 !important;
+  }
+}
+
+@media (max-width: 820px) {
+  html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) ytd-rich-grid-renderer:has([data-zoz-rec-container="1"]) {
+    --ytd-rich-grid-items-per-row: 2 !important;
+  }
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) ytd-rich-grid-renderer #contents[data-zoz-rec-container="1"] > ytd-rich-item-renderer,
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) ytd-rich-grid-renderer #contents[data-zoz-rec-container="1"] > .zoz-rec-yt-inline.zoz-rec-yt-grid,
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) [data-zoz-rec-layout="flex"] > .zoz-rec-yt-inline.zoz-rec-yt-grid,
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) [data-zoz-rec-flex="wrap"] > .zoz-rec-yt-inline.zoz-rec-yt-grid {
+  flex: 0 0 auto !important;
+  flex-direction: column !important;
+  gap: 8px !important;
+  width: calc(100% / var(--ytd-rich-grid-items-per-row, 4) - 16px) !important;
+  min-width: 210px !important;
+  max-width: none !important;
+  margin: 0 8px 26px 8px !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) [data-zoz-rec-layout="grid"] > .zoz-rec-yt-inline.zoz-rec-yt-grid {
+  flex-direction: column !important;
+  gap: 8px !important;
+  width: 100% !important;
+  margin: 0 0 24px 0 !important;
+  padding: 0 !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) ytd-rich-grid-renderer #contents[data-zoz-rec-container="1"] > ytd-rich-section-renderer,
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) ytd-rich-grid-renderer #contents[data-zoz-rec-container="1"] > ytd-continuation-item-renderer {
+  flex: 0 0 100% !important;
+  width: 100% !important;
+  grid-column: 1 / -1 !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-yt-inline.zoz-rec-yt-grid .zoz-rec-yt-inline-thumb {
+  width: 100% !important;
+  height: auto !important;
+  flex: 0 0 auto !important;
+  aspect-ratio: 16 / 9 !important;
+  border-radius: 12px !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-yt-inline.zoz-rec-yt-grid .zoz-rec-yt-inline-info {
+  padding-right: 0 !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-yt-inline.zoz-rec-yt-grid .zoz-rec-yt-inline-title {
+  font-size: 14.5px !important;
+  line-height: 20px !important;
+}
+
+/* Watch Page Below-Player Responsive Multi-Column Row (when #secondary stacks below player <=1015px) */
+html[data-zoz-site="youtube"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) ytd-watch-flexy:not([is-two-columns_]) #related #contents[data-zoz-rec-container="1"] {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  align-items: flex-start !important;
+  gap: 14px 16px !important;
+}
+
+html[data-zoz-site="youtube"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) ytd-watch-flexy:not([is-two-columns_]) #related #contents[data-zoz-rec-container="1"] > .zoz-rec-yt-inline,
+html[data-zoz-site="youtube"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) ytd-watch-flexy:not([is-two-columns_]) #related #contents[data-zoz-rec-container="1"] > yt-lockup-view-model,
+html[data-zoz-site="youtube"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) ytd-watch-flexy:not([is-two-columns_]) #related #contents[data-zoz-rec-container="1"] > ytd-compact-video-renderer {
+  flex: 0 0 auto !important;
+  flex-direction: column !important;
+  width: calc(33.333% - 11px) !important;
+  min-width: 220px !important;
+  margin: 0 0 10px 0 !important;
+  padding: 0 !important;
+}
+
+@media (max-width: 760px) {
+  html[data-zoz-site="youtube"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) ytd-watch-flexy:not([is-two-columns_]) #related #contents[data-zoz-rec-container="1"] > .zoz-rec-yt-inline,
+  html[data-zoz-site="youtube"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) ytd-watch-flexy:not([is-two-columns_]) #related #contents[data-zoz-rec-container="1"] > yt-lockup-view-model,
+  html[data-zoz-site="youtube"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) ytd-watch-flexy:not([is-two-columns_]) #related #contents[data-zoz-rec-container="1"] > ytd-compact-video-renderer {
+    width: calc(50% - 8px) !important;
+    min-width: 160px !important;
+  }
+}
+
+html[data-zoz-site="youtube"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) ytd-watch-flexy:not([is-two-columns_]) #related #contents[data-zoz-rec-container="1"] > .zoz-rec-yt-inline .zoz-rec-yt-inline-thumb {
+  width: 100% !important;
+  height: auto !important;
+  flex: 0 0 auto !important;
+  aspect-ratio: 16 / 9 !important;
+  border-radius: 10px !important;
+}
+
+html[data-zoz-site="youtube"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) ytd-watch-flexy:not([is-two-columns_]) #related #contents[data-zoz-rec-container="1"] > ytd-continuation-item-renderer {
+  flex: 0 0 100% !important;
+  width: 100% !important;
+}
+
+/* Native XVideos Inline Recommendation Cards & Load-More Button */
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-xv-inline {
+  display: inline-block !important;
+  vertical-align: top !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-more-btn:disabled {
+  opacity: 0.6 !important;
+  cursor: wait !important;
+}
+
+/* Seamless Native TikTok Light & Dark Banner Integration */
+html[data-zoz-site="tiktok"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-banner {
+  background: rgba(22, 24, 35, 0.05) !important;
+  border: 1px solid rgba(22, 24, 35, 0.1) !important;
+  color: #161823 !important;
+  border-radius: 10px !important;
+  padding: 7px 12px !important;
+  margin: 0 0 12px 0 !important;
+  font-family: "TikTokFont", "ProximaNova", Arial, sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+}
+
+html[data-zoz-site="tiktok"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-focus-btn,
+html[data-zoz-site="tiktok"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-off-btn {
+  background: rgba(22, 24, 35, 0.07) !important;
+  color: #161823 !important;
+  border: none !important;
+  border-radius: 6px !important;
+  padding: 4px 10px !important;
+  font-size: 11.5px !important;
+  font-weight: 600 !important;
+}
+
+html[data-zoz-site="tiktok"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-focus-btn:hover,
+html[data-zoz-site="tiktok"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-off-btn:hover {
+  background: rgba(22, 24, 35, 0.13) !important;
+}
+
+html[data-zoz-site="tiktok"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-focus-btn.active {
+  background: #fe2c55 !important;
+  color: #ffffff !important;
+}
+
+html[data-zoz-site="tiktok"][data-theme="dark"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-banner,
+html[data-zoz-site="tiktok"][data-zoz-dark="1"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-banner {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  color: rgba(255, 255, 255, 0.92) !important;
+}
+
+html[data-zoz-site="tiktok"][data-theme="dark"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-focus-btn,
+html[data-zoz-site="tiktok"][data-theme="dark"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-off-btn,
+html[data-zoz-site="tiktok"][data-zoz-dark="1"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-focus-btn,
+html[data-zoz-site="tiktok"][data-zoz-dark="1"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-off-btn {
+  background: rgba(255, 255, 255, 0.14) !important;
+  color: rgba(255, 255, 255, 0.94) !important;
+}
+
+html[data-zoz-site="tiktok"][data-zoz-dark="1"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-focus-btn:hover,
+html[data-zoz-site="tiktok"][data-zoz-dark="1"]:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-off-btn:hover {
+  background: rgba(255, 255, 255, 0.22) !important;
+}
+
+@media (prefers-color-scheme: dark) {
+  html[data-zoz-site="tiktok"]:not([data-theme="light"]):not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-banner {
+    background: rgba(255, 255, 255, 0.08) !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    color: rgba(255, 255, 255, 0.9) !important;
+  }
+
+  html[data-zoz-site="tiktok"]:not([data-theme="light"]):not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-focus-btn,
+  html[data-zoz-site="tiktok"]:not([data-theme="light"]):not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-off-btn {
+    background: rgba(255, 255, 255, 0.12) !important;
+    color: rgba(255, 255, 255, 0.9) !important;
+  }
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-stream-pill {
+  position: relative !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  margin: 6px 0 0 0 !important;
+  padding: 4px 10px !important;
+  border-radius: 999px !important;
+  background: rgba(16, 185, 129, 0.2) !important;
+  border: 1px solid rgba(52, 211, 153, 0.55) !important;
+  color: #ecfdf5 !important;
+  font-family: "TikTokFont", system-ui, sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  z-index: 20 !important;
+}
+
+html:not([data-zoz-disabled="1"]):not([data-zoz-rec-disabled="1"]) .zoz-rec-stream-pill[data-zoz-match="low"] {
+  background: rgba(15, 23, 42, 0.72) !important;
+  border-color: rgba(148, 163, 184, 0.35) !important;
+  color: #cbd5e1 !important;
+}
+
+/* Premium Ultra VIP Silver-Purple Brand Theme (YouTube & XVideos Top-Left Logos) */
+html[data-zoz-premium-brand="1"][data-zoz-brand-site="youtube"] #masthead ytd-topbar-logo-renderer,
+html[data-zoz-premium-brand="1"][data-zoz-brand-site="youtube"] ytd-masthead ytd-topbar-logo-renderer {
+  width: auto !important;
+  max-width: 295px !important;
+  overflow: visible !important;
+}
+
+html[data-zoz-premium-brand="1"][data-zoz-brand-site="youtube"] #masthead ytd-topbar-logo-renderer a#logo,
+html[data-zoz-premium-brand="1"][data-zoz-brand-site="youtube"] ytd-masthead ytd-topbar-logo-renderer a#logo,
+html[data-zoz-premium-brand="1"][data-zoz-brand-site="youtube"] ytm-mobile-topbar-renderer ytm-home-logo a#logo {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  width: auto !important;
+  overflow: visible !important;
+  padding-right: 6px !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+}
+
+html[data-zoz-premium-brand="1"][data-zoz-brand-site="youtube"] #masthead ytd-topbar-logo-renderer #country-code,
+html[data-zoz-premium-brand="1"][data-zoz-brand-site="youtube"] ytd-masthead ytd-topbar-logo-renderer #country-code {
+  display: none !important;
+}
+
+html[data-zoz-premium-brand="1"][data-zoz-brand-site="youtube"] #masthead ytd-topbar-logo-renderer #logo-icon svg,
+html[data-zoz-premium-brand="1"][data-zoz-brand-site="youtube"] ytd-masthead ytd-topbar-logo-renderer #logo-icon svg {
+  filter: drop-shadow(0 0 5px rgba(167, 139, 250, 0.45)) !important;
+}
+
+html[data-zoz-premium-brand="1"][data-zoz-brand-site="youtube"] #masthead ytd-topbar-logo-renderer #logo-icon svg:not([data-zoz-svg-colored="1"]),
+html[data-zoz-premium-brand="1"][data-zoz-brand-site="youtube"] ytd-masthead ytd-topbar-logo-renderer #logo-icon svg:not([data-zoz-svg-colored="1"]),
+html[data-zoz-premium-brand="1"][data-zoz-brand-site="youtube"] ytm-mobile-topbar-renderer ytm-home-logo svg:not([data-zoz-svg-colored="1"]) {
+  filter: grayscale(1) sepia(0.35) hue-rotate(228deg) saturate(2.2) contrast(1.12) drop-shadow(0 0 5px rgba(167, 139, 250, 0.5)) !important;
+}
+
+html[data-zoz-premium-brand="1"][data-zoz-brand-site="youtube"] #masthead ytd-topbar-logo-renderer a#logo:not(:has(> .zoz-brand-vip-connector))::after,
+html[data-zoz-premium-brand="1"][data-zoz-brand-site="youtube"] ytd-masthead ytd-topbar-logo-renderer a#logo:not(:has(> .zoz-brand-vip-connector))::after {
+  content: "• PREMIUM ULTRA VIP" !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  padding: 3px 8px !important;
+  border-radius: 999px !important;
+  font-family: "Roboto", "Segoe UI", system-ui, sans-serif !important;
+  font-size: 10.5px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.04em !important;
+  color: #6d589c !important;
+  background: linear-gradient(135deg, rgba(167, 139, 250, 0.16), rgba(203, 213, 225, 0.22)) !important;
+  border: 1px solid rgba(167, 139, 250, 0.5) !important;
+  white-space: nowrap !important;
+}
+
+html[data-zoz-premium-brand="1"][data-zoz-brand-site="youtube"][data-zoz-brand-theme="dark"] #masthead ytd-topbar-logo-renderer a#logo:not(:has(> .zoz-brand-vip-connector))::after,
+html[data-zoz-premium-brand="1"][data-zoz-brand-site="youtube"][data-zoz-brand-theme="dark"] ytd-masthead ytd-topbar-logo-renderer a#logo:not(:has(> .zoz-brand-vip-connector))::after {
+  color: #e9d5ff !important;
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.22), rgba(226, 232, 240, 0.14)) !important;
+}
+
+html[data-zoz-premium-brand="1"][data-zoz-brand-site="xvideos"] #site-logo-link,
+html[data-zoz-premium-brand="1"][data-zoz-brand-site="xvideos"] #header a.head__logo,
+html[data-zoz-premium-brand="1"][data-zoz-brand-site="xvideos"] header.head__top__container a.head__logo {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  width: auto !important;
+  height: 36px !important;
+  overflow: visible !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+}
+
+html[data-zoz-premium-brand="1"][data-zoz-brand-site="xvideos"] #site-logo,
+html[data-zoz-premium-brand="1"][data-zoz-brand-site="xvideos"] a.head__logo img {
+  height: 27px !important;
+  width: auto !important;
+  flex-shrink: 0 !important;
+  filter: grayscale(1) invert(0.56) sepia(0.45) hue-rotate(228deg) saturate(2.5) brightness(0.95) contrast(1.25) drop-shadow(0 0 3px rgba(139, 92, 246, 0.45)) !important;
+}
+
+html[data-zoz-premium-brand="1"][data-zoz-brand-site="xvideos"][data-zoz-brand-theme="dark"] #site-logo,
+html[data-zoz-premium-brand="1"][data-zoz-brand-site="xvideos"][data-zoz-brand-theme="dark"] a.head__logo img {
+  filter: grayscale(1) sepia(0.34) hue-rotate(226deg) saturate(2.45) brightness(1.06) contrast(1.18) drop-shadow(0 0 6px rgba(196, 181, 253, 0.55)) !important;
+}
+
+html[data-zoz-premium-brand="1"][data-zoz-brand-site="xvideos"] .head__top__container .head__search {
+  flex: 1 1 200px !important;
+  min-width: 170px !important;
+}
+
+html[data-zoz-premium-brand="1"] .zoz-brand-vip-connector {
+  display: inline-flex !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  flex-shrink: 0 !important;
+  align-items: center !important;
+  gap: 5px !important;
+  white-space: nowrap !important;
+  vertical-align: middle !important;
+  line-height: 1 !important;
+  padding: 3px 8px 3px 6px !important;
+  border-radius: 999px !important;
+  background: linear-gradient(135deg, rgba(167, 139, 250, 0.16), rgba(203, 213, 225, 0.22)) !important;
+  border: 1px solid rgba(167, 139, 250, 0.5) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 1px 5px rgba(124, 58, 237, 0.22) !important;
+}
+
+html[data-zoz-premium-brand="1"][data-zoz-brand-theme="dark"] .zoz-brand-vip-connector {
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.22), rgba(226, 232, 240, 0.14)) !important;
+  border-color: rgba(196, 181, 253, 0.55) !important;
+  box-shadow: inset 0 1px 0 rgba(245, 243, 255, 0.25), 0 0 8px rgba(167, 139, 250, 0.3) !important;
+}
+
+html[data-zoz-premium-brand="1"] .zoz-brand-vip-sep {
+  width: 5px !important;
+  height: 5px !important;
+  border-radius: 999px !important;
+  flex-shrink: 0 !important;
+  background: linear-gradient(135deg, #c4b5fd, #7c3aed) !important;
+  box-shadow: 0 0 4px rgba(167, 139, 250, 0.8) !important;
+}
+
+html[data-zoz-premium-brand="1"] .zoz-brand-vip-label {
+  font-family: "Roboto", "Segoe UI", system-ui, -apple-system, sans-serif !important;
+  font-size: 10.5px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.04em !important;
+  text-transform: uppercase !important;
+  background: linear-gradient(125deg, #5b4394 0%, #8b6cd9 38%, #64748b 70%, #4c3b7a 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+html[data-zoz-premium-brand="1"][data-zoz-brand-theme="dark"] .zoz-brand-vip-label {
+  background: linear-gradient(125deg, #f5f3ff 0%, #ddd6fe 35%, #cbd5e1 70%, #c4b5fd 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+html[data-zoz-premium-brand="1"] .zoz-brand-vip-xv .zoz-brand-vip-label {
+  font-size: 10px !important;
+}
+
+html[data-zoz-premium-brand="1"] .zoz-brand-vip-connector.zoz-brand-vip-ytm {
+  padding: 2px 5px 2px 4px !important;
+  gap: 3px !important;
+}
+
+html[data-zoz-premium-brand="1"] .zoz-brand-vip-connector.zoz-brand-vip-ytm .zoz-brand-vip-sep {
+  width: 3.5px !important;
+  height: 3.5px !important;
+}
+
+html[data-zoz-premium-brand="1"] .zoz-brand-vip-connector.zoz-brand-vip-ytm .zoz-brand-vip-label {
+  font-size: 7.5px !important;
+  letter-spacing: 0.01em !important;
+}
+
+@media (max-width: 720px) {
+  html[data-zoz-premium-brand="1"][data-zoz-brand-site="youtube"] #masthead ytd-topbar-logo-renderer a#logo,
+  html[data-zoz-premium-brand="1"][data-zoz-brand-site="youtube"] ytd-masthead ytd-topbar-logo-renderer a#logo {
+    gap: 2px !important;
+    padding-right: 0 !important;
+  }
+
+  html[data-zoz-premium-brand="1"][data-zoz-brand-site="youtube"] #masthead ytd-topbar-logo-renderer #logo-icon,
+  html[data-zoz-premium-brand="1"][data-zoz-brand-site="youtube"] ytd-masthead ytd-topbar-logo-renderer #logo-icon {
+    width: 60px !important;
+    padding: 16px 2px !important;
+  }
+
+  html[data-zoz-premium-brand="1"][data-zoz-brand-site="youtube"] #masthead ytd-topbar-logo-renderer #logo-icon svg,
+  html[data-zoz-premium-brand="1"][data-zoz-brand-site="youtube"] ytd-masthead ytd-topbar-logo-renderer #logo-icon svg {
+    width: 58px !important;
+  }
+
+  html[data-zoz-premium-brand="1"] .zoz-brand-vip-connector {
+    padding: 2px 4px 2px 3px !important;
+    gap: 2px !important;
+  }
+
+  html[data-zoz-premium-brand="1"] .zoz-brand-vip-sep {
+    width: 3px !important;
+    height: 3px !important;
+  }
+
+  html[data-zoz-premium-brand="1"] .zoz-brand-vip-label {
+    font-size: 6.5px !important;
+    letter-spacing: 0.01em !important;
+  }
+}
+
+/* Always-On-Top Floating Video (Picture-in-Picture) Hover Control & Toast */
+html[data-zoz-pip-disabled="1"] .zoz-pip-fab-wrap,
+html[data-zoz-pip-disabled="1"] .zoz-pip-toast,
+.zoz-pip-fab-wrap[data-zoz-hidden="1"] {
+  display: none !important;
+  pointer-events: none !important;
+}
+
+.zoz-pip-fab-wrap {
+  position: fixed !important;
+  z-index: 2147483640 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  pointer-events: auto !important;
+}
+
+.zoz-pip-fab {
+  appearance: none !important;
+  border: 1px solid rgba(196, 181, 253, 0.52) !important;
+  background: rgba(15, 23, 42, 0.82) !important;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+  color: #f8fafc !important;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif !important;
+  font-size: 11.5px !important;
+  font-weight: 600 !important;
+  line-height: 1 !important;
+  padding: 7px 11px !important;
+  border-radius: 999px !important;
+  cursor: pointer !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.42) !important;
+  transition: transform 0.14s ease, background 0.14s ease !important;
+}
+
+.zoz-pip-fab:hover {
+  transform: scale(1.03) !important;
+  background: rgba(91, 33, 182, 0.9) !important;
+}
+
+.zoz-pip-fab.active {
+  background: rgba(124, 58, 237, 0.92) !important;
+  border-color: #ddd6fe !important;
+}
+
+.zoz-pip-toast {
+  position: fixed !important;
+  right: 16px !important;
+  bottom: 16px !important;
+  z-index: 2147483645 !important;
+  max-width: 390px !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  padding: 9px 12px !important;
+  border-radius: 10px !important;
+  background: rgba(15, 23, 42, 0.94) !important;
+  border: 1px solid rgba(167, 139, 250, 0.55) !important;
+  color: #f1f5f9 !important;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif !important;
+  font-size: 12px !important;
+  line-height: 1.35 !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45) !important;
+}
+
+.zoz-pip-toast-btn {
+  flex-shrink: 0 !important;
+  border: none !important;
+  border-radius: 7px !important;
+  padding: 6px 10px !important;
+  background: linear-gradient(135deg, #8b5cf6, #6d28d9) !important;
+  color: #ffffff !important;
+  font-size: 11.5px !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+}

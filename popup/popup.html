@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="dark">
+  <title>ZOZ AdShield E5</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="botanical-top-canopy" aria-hidden="true">
+    <svg id="botanical-top-stage" class="botanical-top-stage" viewBox="0 0 430 74" preserveAspectRatio="xMidYMin slice"></svg>
+  </div>
+  <div class="botanical-frame" aria-hidden="true">
+    <svg id="botanical-stage" class="botanical-stage" viewBox="0 0 430 590" preserveAspectRatio="xMidYMin slice"></svg>
+  </div>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <div class="shield-badge" aria-hidden="true">E5</div>
+        <div>
+          <h1>ZOZ AdShield E5</h1>
+          <p class="subtitle">Zero-Refresh Anti-Redirect &amp; AI AdBlocker</p>
+        </div>
+      </div>
+      <label class="switch" title="Aktifkan/Matikan Perlindungan">
+        <input type="checkbox" id="toggle-enabled" checked>
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <section class="status-bar">
+      <div class="model-pill" id="model-status">
+        <span class="dot loading" id="model-dot"></span>
+        <span id="model-text">Memuat zoz_e5_small...</span>
+      </div>
+      <div class="status-actions">
+        <button type="button" id="btn-wind-toggle" class="wind-toggle-btn" title="Hentikan sementara goyangan angin tanaman">
+          Angin: Hidup
+        </button>
+        <button type="button" id="btn-whitelist" class="whitelist-btn" title="Kecualikan situs ini">
+          Izinkan Situs
+        </button>
+      </div>
+    </section>
+
+    <section class="site-banner" id="current-site">
+      Situs aktif: <strong id="site-host">-</strong>
+    </section>
+
+    <section class="stats-grid">
+      <div class="stat-card accent-cyan">
+        <div class="stat-value" id="stat-redirects">0</div>
+        <div class="stat-label">Redirect Diblokir</div>
+      </div>
+      <div class="stat-card accent-emerald">
+        <div class="stat-value" id="stat-dom">0</div>
+        <div class="stat-label">Iklan Diblokir</div>
+      </div>
+      <div class="stat-card accent-violet">
+        <div class="stat-value" id="stat-ai">0</div>
+        <div class="stat-label">Dianalisis AI E5</div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-title">Modul Proteksi</div>
+      <div class="toggle-row">
+        <div>
+          <div class="toggle-name">Anti-Redirect Zero-Refresh</div>
+          <div class="toggle-desc">Tolak mentah-mentah redirect, popunder &amp; click-hijack</div>
+        </div>
+        <label class="switch small">
+          <input type="checkbox" id="toggle-redirects" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="toggle-row">
+        <div>
+          <div class="toggle-name">Wajib Klik 2x untuk Redirect</div>
+          <div class="toggle-desc">Klik 1x ke situs lain diblokir; klik ke-2 (4 dtk) untuk lanjut jika aman</div>
+        </div>
+        <label class="switch small">
+          <input type="checkbox" id="toggle-double-click" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="toggle-row">
+        <div>
+          <div class="toggle-name">Scanner DOM AI E5</div>
+          <div class="toggle-desc">Sembunyikan banner, overlay &amp; tautan iklan</div>
+        </div>
+        <label class="switch small">
+          <input type="checkbox" id="toggle-dom" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="toggle-row">
+        <div>
+          <div class="toggle-name">Blokir Iklan Video</div>
+          <div class="toggle-desc">Blokir pre-roll VAST/VPAID, skip iklan YouTube &amp; overlay player</div>
+        </div>
+        <label class="switch small">
+          <input type="checkbox" id="toggle-video-ads" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="toggle-row">
+        <div>
+          <div class="toggle-name">Algoritma Rekomendasi Video E5</div>
+          <div class="toggle-desc">5 Cabang Paralel Kooperatif E5 (pecah info + berbagi jejak)</div>
+        </div>
+        <label class="switch small">
+          <input type="checkbox" id="toggle-video-recommender" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="cluster-box" id="cluster-status-box">
+        <div class="cluster-meta" id="cluster-like-counts">Like Tersimpan — TikTok: 0 • YouTube: 0</div>
+        <div class="branch-meta" id="cluster-branches">5 Cabang Paralel: Inti • Tagar • Kreator • Eksplorasi • Eksentrisitas</div>
+        <div class="cluster-chips" id="cluster-chips"></div>
+      </div>
+      <div class="toggle-row">
+        <div>
+          <div class="toggle-name">Filter Jaringan DNR</div>
+          <div class="toggle-desc">Blokir skrip jaringan iklan &amp; pelacak di level browser</div>
+        </div>
+        <label class="switch small">
+          <input type="checkbox" id="toggle-network" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="toggle-row">
+        <div>
+          <div class="toggle-name">Popup Video Mengambang (PiP)</div>
+          <div class="toggle-desc">Videonya saja mengambang Always On Top saat pindah tab/app (Alt+P)</div>
+        </div>
+        <label class="switch small">
+          <input type="checkbox" id="toggle-floating-video" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="toggle-row">
+        <div>
+          <div class="toggle-name">Ikon Premium Ultra VIP</div>
+          <div class="toggle-desc">Logo YouTube &amp; XVideos silver keunguan + Premium Ultra VIP</div>
+        </div>
+        <label class="switch small">
+          <input type="checkbox" id="toggle-premium-brand" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="sensitivity-row">
+        <span>Sensitivitas E5</span>
+        <div class="segmented" role="group" aria-label="Sensitivitas AI">
+          <button type="button" class="seg-btn" data-sens="relaxed">Santai</button>
+          <button type="button" class="seg-btn active" data-sens="balanced">Seimbang</button>
+          <button type="button" class="seg-btn" data-sens="aggressive">Agresif</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-title">Uji Langsung dengan zoz_e5_small</div>
+      <div class="test-row">
+        <input type="text" id="test-input" placeholder="Tempel URL atau teks iklan (mis. slot gacor / afu.php)">
+        <button type="button" id="btn-test" class="primary-btn">Uji</button>
+      </div>
+      <div id="test-result" class="test-result hidden"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <span class="panel-title">Log Pemblokiran Terbaru</span>
+        <div class="log-actions">
+          <button type="button" id="btn-clear-rec-history" class="text-btn" title="Hapus riwayat tontonan rekomendasi E5">Reset Minat</button>
+          <button type="button" id="btn-clear-logs" class="text-btn">Bersihkan</button>
+        </div>
+      </div>
+      <ul id="log-list" class="log-list">
+        <li class="log-empty">Belum ada iklan atau redirect yang diblokir.</li>
+      </ul>
+    </section>
+  </div>
+  <script src="botanical-canopy.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
